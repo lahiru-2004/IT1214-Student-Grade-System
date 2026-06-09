@@ -25,3 +25,17 @@ class  Student{
 		System.out.println("student ID : "+studentId+" | student name : "+name+" | marks : "+marks);
 	}
 }
+class Application{
+	ArrayList<Student>students=new ArrayList<>();
+	double sum=0;
+	
+	public void addStudent(Student stu){
+		students.add(stu);
+	}
+	public void displayStudents(){
+		for(Student s:students){
+			s.display();
+		}
+	}
+	
+}
